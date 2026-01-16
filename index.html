@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ashoka Model School Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF9933", // Deep Saffron
+                        "secondary": "#138808", // India Green
+                        "accent": "#000080", // Navy Blue (Ashoka Chakra)
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#121212",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+        }
+        .bento-item {
+            aspect-ratio: 1 / 1.15;
+        }
+        .ashoka-chakra-bg {
+            background-image: radial-gradient(circle, transparent 30%, rgba(0,0,128,0.03) 31%, transparent 32%);
+            background-size: 40px 40px;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#121716] dark:text-white transition-colors duration-300 ashoka-chakra-bg">
+<div class="relative flex h-screen w-full flex-col overflow-x-hidden">
+<div class="flex flex-col items-center pt-12 pb-6 px-6">
+<div class="relative size-24 mb-4 flex items-center justify-center">
+<div class="absolute inset-0 rounded-full border-4 border-primary border-t-secondary animate-spin-slow"></div>
+<div class="size-20 rounded-full bg-white shadow-lg flex items-center justify-center border-2 border-accent/20 relative overflow-hidden">
+<span class="material-symbols-outlined text-accent text-5xl opacity-20 absolute">settings_suggest</span>
+<span class="material-symbols-outlined text-accent text-4xl font-bold z-10">auto_stories</span>
+</div>
+<div class="absolute -top-2 -right-2 bg-secondary text-white size-8 rounded-full flex items-center justify-center shadow-md border-2 border-white">
+<span class="material-symbols-outlined text-sm">history_edu</span>
+</div>
+<div class="absolute -bottom-1 -left-2 bg-primary text-white size-8 rounded-full flex items-center justify-center shadow-md border-2 border-white">
+<span class="material-symbols-outlined text-sm">lightbulb</span>
+</div>
+</div>
+<h2 class="text-accent dark:text-primary text-xs font-black uppercase tracking-[0.3em] leading-tight text-center">
+                Ashoka Model School
+            </h2>
+</div>
+<div class="flex flex-col flex-1 px-6 pb-12 overflow-y-auto">
+<div class="mb-10 text-center">
+<h1 class="text-[#121716] dark:text-white tracking-tight text-[28px] font-extrabold leading-tight pb-3">
+                    Welcome to Ashoka Model School Portal
+                </h1>
+<p class="text-[#121716]/60 dark:text-white/60 text-base font-medium leading-relaxed max-w-[280px] mx-auto">
+                    Select your portal access to view schedules and academic results.
+                </p>
+</div>
+<div class="bento-grid mb-12">
+<button class="bento-item flex flex-col justify-between bg-white dark:bg-[#1e1e1e] p-5 rounded-2xl border-b-4 border-secondary/30 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] hover:shadow-lg transition-all text-left">
+<div class="bg-secondary/10 size-12 rounded-xl flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl font-semibold">school</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#121716] dark:text-white">Student</h3>
+<p class="text-[10px] uppercase tracking-wider font-bold text-secondary/70 mt-1">LMS &amp; Grades</p>
+</div>
+</button>
+<button class="bento-item flex flex-col justify-between bg-white dark:bg-[#1e1e1e] p-5 rounded-2xl border-b-4 border-primary/30 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] hover:shadow-lg transition-all text-left">
+<div class="bg-primary/10 size-12 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl font-semibold">family_restroom</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#121716] dark:text-white">Parent</h3>
+<p class="text-[10px] uppercase tracking-wider font-bold text-primary/70 mt-1">Growth &amp; Fees</p>
+</div>
+</button>
+<button class="bento-item flex flex-col justify-between bg-white dark:bg-[#1e1e1e] p-5 rounded-2xl border-b-4 border-secondary/30 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] hover:shadow-lg transition-all text-left">
+<div class="bg-secondary/10 size-12 rounded-xl flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl font-semibold">assignment_ind</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#121716] dark:text-white">Teacher</h3>
+<p class="text-[10px] uppercase tracking-wider font-bold text-secondary/70 mt-1">Classroom Mgt</p>
+</div>
+</button>
+<button class="bento-item flex flex-col justify-between bg-white dark:bg-[#1e1e1e] p-5 rounded-2xl border-b-4 border-accent/30 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] hover:shadow-lg transition-all text-left">
+<div class="bg-accent/10 size-12 rounded-xl flex items-center justify-center text-accent">
+<span class="material-symbols-outlined text-2xl font-semibold">admin_panel_settings</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#121716] dark:text-white">Admin</h3>
+<p class="text-[10px] uppercase tracking-wider font-bold text-accent/70 mt-1">System Control</p>
+</div>
+</button>
+</div>
+<div class="mt-auto text-center space-y-6">
+<div class="inline-flex items-center justify-center space-x-2 bg-secondary/5 dark:bg-secondary/10 px-5 py-2.5 rounded-full border border-secondary/20">
+<span class="material-symbols-outlined text-secondary text-sm">support_agent</span>
+<span class="text-secondary text-xs font-bold uppercase tracking-widest">Support Center</span>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-accent/80 dark:text-primary/80 text-sm font-bold underline decoration-secondary/30 underline-offset-4" href="#">
+                        Contact Administrator
+                    </a>
+<p class="text-[#121716]/40 dark:text-white/40 text-[9px] font-black uppercase tracking-[0.2em] mt-4">
+                        Powered by Ashoka EduSystem v2.1
+                    </p>
+</div>
+</div>
+</div>
+<div class="fixed -bottom-32 -left-32 size-80 bg-secondary/10 rounded-full blur-[80px] pointer-events-none"></div>
+<div class="fixed -top-32 -right-32 size-80 bg-primary/10 rounded-full blur-[80px] pointer-events-none"></div>
+<div class="h-1.5 w-full flex">
+<div class="flex-1 bg-primary"></div>
+<div class="flex-1 bg-white"></div>
+<div class="flex-1 bg-secondary"></div>
+</div>
+</div>
+
+</body></html>
