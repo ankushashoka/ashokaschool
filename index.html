@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ashoka Official Report Card</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "ashoka-saffron": "#FF9933",
+                        "ashoka-green": "#138808",
+                        "ashoka-blue": "#000080",
+                        "primary": "#138808",
+                        "background-light": "#fdfbf7",
+                        "background-dark": "#1a1f26",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Noto Serif", "serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .paper-shadow {
+                box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            }
+            .textured-bg {
+                background-color: #fdfbf7;
+                background-image: radial-gradient(#e5e7eb 0.5px, transparent 0.5px);
+                background-size: 24px 24px;
+            }
+            .certificate-border {
+                border: 8px double var(--ashoka-green);
+                padding: 4px;
+                outline: 2px solid var(--ashoka-saffron);
+            }
+        }
+        :root {
+            --ashoka-saffron: #FF9933;
+            --ashoka-green: #138808;
+            --ashoka-blue: #000080;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#111518]">
+<div class="relative flex h-screen w-full flex-col overflow-hidden textured-bg dark:bg-background-dark">
+<div class="flex items-center bg-white/90 dark:bg-background-dark/80 backdrop-blur-md px-4 py-3 justify-between border-b border-gray-200 dark:border-gray-700 z-20">
+<div class="text-ashoka-green flex size-10 items-center justify-center rounded-full active:bg-gray-100 transition-colors cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</div>
+<div class="text-center">
+<h2 class="text-ashoka-green text-xs font-black uppercase tracking-[0.2em]">Ashoka Model School</h2>
+<p class="text-[10px] text-gray-500 font-bold uppercase">Report Card Preview</p>
+</div>
+<div class="size-10 flex items-center justify-center">
+<span class="material-symbols-outlined text-ashoka-green">download</span>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto px-4 py-6 pb-40">
+<div class="max-w-md mx-auto bg-white dark:bg-gray-900 paper-shadow relative overflow-hidden certificate-border">
+<div class="absolute inset-0 pointer-events-none opacity-[0.04] flex items-center justify-center z-0 rotate-12">
+<span class="material-symbols-outlined text-[320px] text-ashoka-blue">account_balance</span>
+</div>
+<div class="relative z-10 p-5">
+<div class="flex flex-col items-center text-center mb-6">
+<div class="size-16 bg-white border-2 border-ashoka-green rounded-full flex items-center justify-center mb-3 shadow-sm">
+<span class="material-symbols-outlined text-ashoka-blue text-4xl">account_balance</span>
+</div>
+<h1 class="text-ashoka-green font-serif text-xl font-black leading-tight tracking-tight uppercase">Ashoka Model School</h1>
+<div class="flex flex-col gap-0.5 mt-1 text-[9px] text-gray-600 font-medium uppercase tracking-wider">
+<p>12/A, Ashoka Road, New Delhi, 110001</p>
+<p>Tel: +91 11 2345 6789 | contact@ashoka-model.edu</p>
+<p>Affiliation No: 12345678 (Govt. Recognized)</p>
+</div>
+<div class="flex items-center w-full gap-2 mt-4">
+<div class="h-[1px] flex-1 bg-ashoka-saffron"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-ashoka-blue"></div>
+<div class="h-[1px] flex-1 bg-ashoka-green"></div>
+</div>
+</div>
+<div class="text-center mb-6">
+<h2 class="text-ashoka-saffron font-serif font-black text-lg underline decoration-ashoka-saffron/30 underline-offset-4 uppercase italic">Annual Performance Report</h2>
+<p class="text-ashoka-blue text-[10px] font-bold mt-1 tracking-widest">SESSION 2023 - 2024</p>
+</div>
+<div class="grid grid-cols-2 gap-px bg-gray-200 dark:bg-gray-700 border border-gray-200 dark:border-gray-700 mb-6 rounded overflow-hidden">
+<div class="bg-white dark:bg-gray-900 p-3">
+<p class="text-ashoka-saffron text-[8px] font-black uppercase mb-0.5">Student Name</p>
+<p class="text-[#111518] dark:text-gray-100 text-xs font-black">ADITYA VERMA</p>
+</div>
+<div class="bg-white dark:bg-gray-900 p-3">
+<p class="text-ashoka-saffron text-[8px] font-black uppercase mb-0.5">Roll Number</p>
+<p class="text-[#111518] dark:text-gray-100 text-xs font-mono font-bold">AMS/24/0452</p>
+</div>
+<div class="bg-white dark:bg-gray-900 p-3">
+<p class="text-ashoka-saffron text-[8px] font-black uppercase mb-0.5">Class / Section</p>
+<p class="text-[#111518] dark:text-gray-100 text-xs font-bold">XII - Commerce (A)</p>
+</div>
+<div class="bg-white dark:bg-gray-900 p-3">
+<p class="text-ashoka-saffron text-[8px] font-black uppercase mb-0.5">House</p>
+<p class="text-[#111518] dark:text-gray-100 text-xs font-bold">Maurya House</p>
+</div>
+</div>
+<div class="border-2 border-ashoka-green rounded-sm mb-6 overflow-hidden">
+<table class="w-full text-left text-xs border-collapse">
+<thead>
+<tr class="bg-ashoka-green text-white">
+<th class="p-2 border-b border-ashoka-green font-black uppercase">Subject Name</th>
+<th class="p-2 border-b border-ashoka-green font-black uppercase text-center">Marks</th>
+<th class="p-2 border-b border-ashoka-green font-black uppercase text-center">Grade</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-100 dark:divide-gray-800">
+<tr>
+<td class="p-2.5 font-bold text-ashoka-blue">English Core</td>
+<td class="p-2.5 text-center font-medium">94/100</td>
+<td class="p-2.5 text-center font-black text-ashoka-green">A1</td>
+</tr>
+<tr class="bg-ashoka-saffron/5">
+<td class="p-2.5 font-bold text-ashoka-blue">Accountancy</td>
+<td class="p-2.5 text-center font-medium">89/100</td>
+<td class="p-2.5 text-center font-black text-ashoka-green">A2</td>
+</tr>
+<tr>
+<td class="p-2.5 font-bold text-ashoka-blue">Business Studies</td>
+<td class="p-2.5 text-center font-medium">97/100</td>
+<td class="p-2.5 text-center font-black text-ashoka-green">A1</td>
+</tr>
+<tr class="bg-ashoka-saffron/5">
+<td class="p-2.5 font-bold text-ashoka-blue">Economics</td>
+<td class="p-2.5 text-center font-medium">91/100</td>
+<td class="p-2.5 text-center font-black text-ashoka-green">A1</td>
+</tr>
+<tr>
+<td class="p-2.5 font-bold text-ashoka-blue">Mathematics</td>
+<td class="p-2.5 text-center font-medium">85/100</td>
+<td class="p-2.5 text-center font-black text-ashoka-saffron">B1</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex gap-2 mb-6">
+<div class="flex-1 bg-ashoka-green/10 p-3 rounded border border-ashoka-green/20">
+<p class="text-ashoka-green text-[8px] font-black uppercase mb-1">Percentage</p>
+<p class="text-xl font-serif font-black text-ashoka-green">91.2%</p>
+</div>
+<div class="flex-1 bg-ashoka-saffron/10 p-3 rounded border border-ashoka-saffron/20 text-right">
+<p class="text-ashoka-saffron text-[8px] font-black uppercase mb-1">Final Result</p>
+<p class="text-xl font-serif font-black text-ashoka-saffron">PASSED</p>
+</div>
+</div>
+<div class="mb-8 border-l-4 border-ashoka-saffron pl-3">
+<p class="text-ashoka-blue text-[8px] font-black uppercase mb-1">Teacher's Evaluation</p>
+<p class="text-[11px] leading-relaxed italic text-gray-700 dark:text-gray-300 font-serif">
+                        Aditya is a diligent student with an excellent grasp of commercial concepts. His participation in the debate club has improved his communication skills significantly.
+                    </p>
+</div>
+<div class="flex justify-between items-end pt-4 border-t-2 border-ashoka-green/20">
+<div class="text-center w-24">
+<p class="font-serif italic text-sm text-gray-500 mb-1">S. Sharma</p>
+<div class="h-px w-full bg-gray-300 mb-1"></div>
+<p class="text-[7px] font-black text-ashoka-blue uppercase">Class Teacher</p>
+</div>
+<div class="flex flex-col items-center">
+<div class="size-10 opacity-20 mb-[-10px]">
+<span class="material-symbols-outlined text-ashoka-blue text-4xl">verified</span>
+</div>
+</div>
+<div class="text-center w-24">
+<p class="font-serif italic text-sm text-ashoka-green mb-1">K.P. Ashoka</p>
+<div class="h-px w-full bg-ashoka-green mb-1"></div>
+<p class="text-[7px] font-black text-ashoka-blue uppercase">Director</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-white/95 dark:bg-background-dark/95 backdrop-blur-xl border-t border-gray-200 dark:border-gray-800 flex flex-col gap-3 shadow-[0_-4px_10px_rgba(0,0,0,0.05)]">
+<button class="w-full bg-ashoka-green py-4 px-6 rounded-2xl text-white font-black text-sm tracking-widest flex items-center justify-center gap-2 shadow-lg shadow-ashoka-green/20 active:scale-[0.97] transition-all">
+<span class="material-symbols-outlined text-lg">check_circle</span>
+            APPROVE &amp; PUBLISH
+        </button>
+<button class="w-full bg-white dark:bg-gray-800 py-3 px-6 rounded-2xl text-ashoka-green font-black text-sm tracking-widest border-2 border-ashoka-green/20 flex items-center justify-center gap-2 active:scale-[0.97] transition-all">
+<span class="material-symbols-outlined text-lg">edit_square</span>
+            MODIFY RECORDS
+        </button>
+<div class="h-2"></div>
+</div>
+</div>
+
+</body></html>
