@@ -1,52 +1,46 @@
 <!DOCTYPE html>
-<html class="light" lang="en"><head>
+<html class="dark" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Ashoka Model School Login</title>
+<title>Virtual Classroom</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
+<style type="text/tailwindcss">
+        :root {
+            --school-saffron: #FF9933;
+            --school-green: #138808;
+            --school-navy: #000080;
+            --background-dark: #0a0a0c;
+        }
         tailwind.config = {
             darkMode: "class",
             theme: {
                 extend: {
                     colors: {
-                        "primary": "#FF9933", // Deep Saffron
-                        "secondary": "#138808", // India Green
-                        "accent": "#000080", // Navy Blue (Ashoka Chakra)
-                        "background-light": "#FFFFFF",
-                        "background-dark": "#121212",
+                        "primary": "#FF9933",
+                        "secondary": "#138808",
+                        "institutional": "#000080",
+                        "background-light": "#fdfcf9",
+                        "background-dark": "#0a0a0c",
                     },
                     fontFamily: {
-                        "display": ["Manrope", "sans-serif"]
+                        "display": ["Manrope"]
                     },
-                    borderRadius: {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "1rem",
-                        "full": "9999px"
-                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
                 },
             },
         }
-    </script>
-<style type="text/tailwindcss">
-        .bento-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.25rem;
-        }
-        .bento-item {
-            aspect-ratio: 1 / 1.15;
-        }
-        .ashoka-chakra-bg {
-            background-image: radial-gradient(circle, transparent 30%, rgba(0,0,128,0.03) 31%, transparent 32%);
-            background-size: 40px 40px;
-        }
     </style>
 <style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+        .material-symbols-fill {
+            font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24
+        }
         body {
+            font-family: "Manrope", sans-serif;
             min-height: max(884px, 100dvh);
         }
     </style>
@@ -56,95 +50,144 @@
     }
   </style>
   </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-[#121716] dark:text-white transition-colors duration-300 ashoka-chakra-bg">
-<div class="relative flex h-screen w-full flex-col overflow-x-hidden">
-<div class="flex flex-col items-center pt-12 pb-6 px-6">
-<div class="relative size-24 mb-4 flex items-center justify-center">
-<div class="absolute inset-0 rounded-full border-4 border-primary border-t-secondary animate-spin-slow"></div>
-<div class="size-20 rounded-full bg-white shadow-lg flex items-center justify-center border-2 border-accent/20 relative overflow-hidden">
-<span class="material-symbols-outlined text-accent text-5xl opacity-20 absolute">settings_suggest</span>
-<span class="material-symbols-outlined text-accent text-4xl font-bold z-10">auto_stories</span>
-</div>
-<div class="absolute -top-2 -right-2 bg-secondary text-white size-8 rounded-full flex items-center justify-center shadow-md border-2 border-white">
-<span class="material-symbols-outlined text-sm">history_edu</span>
-</div>
-<div class="absolute -bottom-1 -left-2 bg-primary text-white size-8 rounded-full flex items-center justify-center shadow-md border-2 border-white">
-<span class="material-symbols-outlined text-sm">lightbulb</span>
-</div>
-</div>
-<h2 class="text-accent dark:text-primary text-xs font-black uppercase tracking-[0.3em] leading-tight text-center">
-                Ashoka Model School
-            </h2>
-</div>
-<div class="flex flex-col flex-1 px-6 pb-12 overflow-y-auto">
-<div class="mb-10 text-center">
-<h1 class="text-[#121716] dark:text-white tracking-tight text-[28px] font-extrabold leading-tight pb-3">
-                    Welcome to Ashoka Model School Portal
-                </h1>
-<p class="text-[#121716]/60 dark:text-white/60 text-base font-medium leading-relaxed max-w-[280px] mx-auto">
-                    Select your portal access to view schedules and academic results.
-                </p>
-</div>
-<div class="bento-grid mb-12">
-<button class="bento-item flex flex-col justify-between bg-white dark:bg-[#1e1e1e] p-5 rounded-2xl border-b-4 border-secondary/30 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] hover:shadow-lg transition-all text-left">
-<div class="bg-secondary/10 size-12 rounded-xl flex items-center justify-center text-secondary">
-<span class="material-symbols-outlined text-2xl font-semibold">school</span>
-</div>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col overflow-hidden">
+<header class="flex items-center justify-between px-4 py-3 bg-white/10 dark:bg-black/40 backdrop-blur-md border-b border-white/10">
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2">
+<div class="h-1 w-8 bg-[var(--school-saffron)] rounded-full"></div>
 <div>
-<h3 class="text-lg font-bold text-[#121716] dark:text-white">Student</h3>
-<p class="text-[10px] uppercase tracking-wider font-bold text-secondary/70 mt-1">LMS &amp; Grades</p>
+<h1 class="text-sm font-bold tracking-tight">Virtual Classroom</h1>
+<p class="text-[10px] font-medium text-slate-400">Ashoka Model School</p>
 </div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2 px-2.5 py-1 bg-red-600/20 rounded-full border border-red-500/30">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-500 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-red-600"></span>
+</span>
+<span class="text-[9px] font-bold text-red-500 uppercase tracking-wider">REC</span>
+</div>
+<div class="h-8 w-8 rounded-full bg-slate-700 overflow-hidden border border-[var(--school-green)]">
+<img alt="User profile" class="w-full h-full object-cover" src="https://placehold.co/32x32/0a0a0c/FFF?text=U"/>
+</div>
+</div>
+</header>
+<main class="flex-1 relative flex flex-col overflow-hidden">
+<div class="flex-1 p-4 flex flex-col gap-4">
+<div class="relative w-full aspect-video bg-slate-900 rounded-xl overflow-hidden border border-white/5 group shadow-2xl">
+<img alt="Lesson content" class="w-full h-full object-cover opacity-90" src="https://placehold.co/1280x720/0a0a0c/FFF?text=Lesson"/>
+<div class="absolute top-4 right-4 w-28 aspect-[3/4] bg-slate-800 rounded-lg border-2 border-[var(--school-saffron)] shadow-lg overflow-hidden ring-4 ring-[var(--school-green)]/20">
+<img alt="Instructor live video" class="w-full h-full object-cover" src="https://placehold.co/112x149/0a0a0c/FFF?text=I"/>
+<div class="absolute bottom-1 left-1 bg-black/60 backdrop-blur-md px-1.5 py-0.5 rounded text-[8px] font-bold text-white">Instructor</div>
+</div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<button class="bg-black/60 hover:bg-[var(--school-saffron)] p-2 rounded-lg text-white transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_left</span>
 </button>
-<button class="bento-item flex flex-col justify-between bg-white dark:bg-[#1e1e1e] p-5 rounded-2xl border-b-4 border-primary/30 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] hover:shadow-lg transition-all text-left">
-<div class="bg-primary/10 size-12 rounded-xl flex items-center justify-center text-primary">
-<span class="material-symbols-outlined text-2xl font-semibold">family_restroom</span>
-</div>
-<div>
-<h3 class="text-lg font-bold text-[#121716] dark:text-white">Parent</h3>
-<p class="text-[10px] uppercase tracking-wider font-bold text-primary/70 mt-1">Growth &amp; Fees</p>
-</div>
-</button>
-<button class="bento-item flex flex-col justify-between bg-white dark:bg-[#1e1e1e] p-5 rounded-2xl border-b-4 border-secondary/30 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] hover:shadow-lg transition-all text-left">
-<div class="bg-secondary/10 size-12 rounded-xl flex items-center justify-center text-secondary">
-<span class="material-symbols-outlined text-2xl font-semibold">assignment_ind</span>
-</div>
-<div>
-<h3 class="text-lg font-bold text-[#121716] dark:text-white">Teacher</h3>
-<p class="text-[10px] uppercase tracking-wider font-bold text-secondary/70 mt-1">Classroom Mgt</p>
-</div>
-</button>
-<button class="bento-item flex flex-col justify-between bg-white dark:bg-[#1e1e1e] p-5 rounded-2xl border-b-4 border-accent/30 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] hover:shadow-lg transition-all text-left">
-<div class="bg-accent/10 size-12 rounded-xl flex items-center justify-center text-accent">
-<span class="material-symbols-outlined text-2xl font-semibold">admin_panel_settings</span>
-</div>
-<div>
-<h3 class="text-lg font-bold text-[#121716] dark:text-white">Admin</h3>
-<p class="text-[10px] uppercase tracking-wider font-bold text-accent/70 mt-1">System Control</p>
-</div>
+<div class="bg-black/60 backdrop-blur-sm px-3 py-1.5 rounded-lg text-[10px] font-bold flex items-center border border-white/10">
+                        SLIDE 12 / 45
+                    </div>
+<button class="bg-black/60 hover:bg-[var(--school-saffron)] p-2 rounded-lg text-white transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
 </button>
 </div>
-<div class="mt-auto text-center space-y-6">
-<div class="inline-flex items-center justify-center space-x-2 bg-secondary/5 dark:bg-secondary/10 px-5 py-2.5 rounded-full border border-secondary/20">
-<span class="material-symbols-outlined text-secondary text-sm">support_agent</span>
-<span class="text-secondary text-xs font-bold uppercase tracking-widest">Support Center</span>
 </div>
-<div class="flex flex-col gap-2">
-<a class="text-accent/80 dark:text-primary/80 text-sm font-bold underline decoration-secondary/30 underline-offset-4" href="#">
-                        Contact Administrator
-                    </a>
-<p class="text-[#121716]/40 dark:text-white/40 text-[9px] font-black uppercase tracking-[0.2em] mt-4">
-                        Powered by Ashoka EduSystem v2.1
-                    </p>
+<div class="w-full">
+<div class="flex items-center justify-between mb-3 px-1">
+<div class="flex items-center gap-2">
+<div class="h-3 w-1 bg-[var(--school-green)] rounded-full"></div>
+<h4 class="text-[11px] font-bold text-slate-500 uppercase tracking-widest">Active Participants</h4>
 </div>
+<button class="text-[10px] font-bold text-[var(--school-saffron)] flex items-center gap-1">
+                        VIEW ALL <span class="material-symbols-outlined text-xs">grid_view</span>
+</button>
 </div>
-</div>
-<div class="fixed -bottom-32 -left-32 size-80 bg-secondary/10 rounded-full blur-[80px] pointer-events-none"></div>
-<div class="fixed -top-32 -right-32 size-80 bg-primary/10 rounded-full blur-[80px] pointer-events-none"></div>
-<div class="h-1.5 w-full flex">
-<div class="flex-1 bg-primary"></div>
-<div class="flex-1 bg-white"></div>
-<div class="flex-1 bg-secondary"></div>
+<div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
+<div class="flex-shrink-0 w-24 flex flex-col gap-1.5">
+<div class="aspect-[3/4] bg-slate-800 rounded-lg relative overflow-hidden border-2 border-[var(--school-green)] shadow-[0_0_10px_rgba(19,136,8,0.2)]">
+<img alt="Student Alex" class="w-full h-full object-cover" src="https://placehold.co/96x128/0a0a0c/FFF?text=S1"/>
+<div class="absolute top-1 right-1">
+<span class="material-symbols-outlined text-[var(--school-saffron)] text-xs material-symbols-fill">mic</span>
 </div>
 </div>
+<p class="text-[11px] font-semibold text-center truncate">Alex M.</p>
+</div>
+<div class="flex-shrink-0 w-24 flex flex-col gap-1.5">
+<div class="aspect-[3/4] bg-slate-800 rounded-lg relative overflow-hidden border border-white/10">
+<img alt="Student Sarah" class="w-full h-full object-cover" src="https://placehold.co/96x128/0a0a0c/FFF?text=S2"/>
+<div class="absolute top-1 right-1">
+<span class="material-symbols-outlined text-white/40 text-xs material-symbols-fill">mic_off</span>
+</div>
+</div>
+<p class="text-[11px] font-semibold text-center truncate">Sarah J.</p>
+</div>
+<div class="flex-shrink-0 w-24 flex flex-col gap-1.5">
+<div class="aspect-[3/4] bg-slate-800 rounded-lg relative overflow-hidden border border-white/10">
+<img alt="Student Jamie" class="w-full h-full object-cover" src="https://placehold.co/96x128/0a0a0c/FFF?text=S3"/>
+</div>
+<p class="text-[11px] font-semibold text-center truncate">Jamie L.</p>
+</div>
+<div class="flex-shrink-0 w-24 flex flex-col gap-1.5">
+<div class="aspect-[3/4] bg-[var(--school-green)]/10 rounded-lg relative overflow-hidden border border-white/10 flex items-center justify-center">
+<span class="text-xl font-bold text-[var(--school-green)]">LW</span>
+</div>
+<p class="text-[11px] font-semibold text-center truncate">Leo W.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-auto bg-white/5 dark:bg-black/20 border-t border-white/5">
+<div class="flex px-4">
+<button class="flex flex-1 items-center justify-center border-b-2 border-[var(--school-saffron)] text-[var(--school-saffron)] py-3 gap-2">
+<span class="material-symbols-outlined text-sm material-symbols-fill">chat</span>
+<span class="text-xs font-bold uppercase tracking-tight">Chat</span>
+<span class="w-1.5 h-1.5 bg-[var(--school-saffron)] rounded-full"></span>
+</button>
+<button class="flex flex-1 items-center justify-center border-b-2 border-transparent text-slate-400 py-3 gap-2 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">description</span>
+<span class="text-xs font-bold uppercase tracking-tight">Materials</span>
+</button>
+</div>
+</div>
+</main>
+<nav class="bg-black/80 px-4 pt-3 pb-8 border-t border-white/10">
+<div class="flex items-center justify-between gap-2 max-w-md mx-auto">
+<button class="flex flex-col items-center gap-1.5 group">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-white/10 text-white group-active:scale-95 transition-all border border-white/10">
+<span class="material-symbols-outlined text-2xl">mic</span>
+</div>
+<span class="text-[9px] font-bold text-white/60 uppercase tracking-tighter">Mute</span>
+</button>
+<button class="flex flex-col items-center gap-1.5 group">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-[var(--school-green)] text-white group-active:scale-95 transition-all shadow-lg border border-white/10">
+<span class="material-symbols-outlined text-2xl material-symbols-fill">videocam</span>
+</div>
+<span class="text-[9px] font-bold text-[var(--school-green)] uppercase tracking-tighter">Video</span>
+</button>
+<button class="flex flex-col items-center gap-1.5 group">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-[var(--school-saffron)] text-white group-active:scale-95 transition-all shadow-lg border border-white/10">
+<span class="material-symbols-outlined text-2xl material-symbols-fill">present_to_all</span>
+</div>
+<span class="text-[9px] font-bold text-[var(--school-saffron)] uppercase tracking-tighter">Share</span>
+</button>
+<button class="flex flex-col items-center gap-1.5 group relative">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-white/10 text-white group-active:scale-95 transition-all border border-white/10">
+<span class="material-symbols-outlined text-2xl">group</span>
+</div>
+<div class="absolute -top-1 -right-1 bg-[var(--school-green)] text-white text-[10px] font-black px-1.5 py-0.5 rounded-full border-2 border-black">
+                    24
+                </div>
+<span class="text-[9px] font-bold text-white/60 uppercase tracking-tighter">Users</span>
+</button>
+<button class="flex flex-col items-center gap-1.5 group">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-red-600/20 text-red-500 group-active:scale-95 transition-all border border-red-500/40">
+<span class="material-symbols-outlined text-2xl material-symbols-fill">call_end</span>
+</div>
+<span class="text-[9px] font-bold text-red-500 uppercase tracking-tighter">Leave</span>
+</button>
+</div>
+</nav>
 
 </body></html>
