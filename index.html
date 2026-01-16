@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ashoka School Noticeboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF9933", // Saffron for Ashoka branding
+                        "secondary": "#138808", // Indian Green
+                        "ashoka-blue": "#000080", // Navy Blue for accents
+                        "background-light": "#fefefe",
+                        "background-dark": "#121212",
+                        "priority-saffron": "#fff4e6",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .ios-blur {
+                backdrop-filter: blur(20px);
+                -webkit-backdrop-filter: blur(20px);
+            }
+            .hide-scrollbar::-webkit-scrollbar { display: none; }
+            .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        }
+        body { font-family: 'Manrope', sans-serif; min-height: 100dvh; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#121617] dark:text-gray-100 font-display transition-colors duration-300">
+<header class="sticky top-0 z-40 w-full bg-white/90 dark:bg-background-dark/90 ios-blur border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center px-4 h-20 justify-between">
+<div class="flex items-center gap-3">
+<div class="size-11 flex items-center justify-center rounded-xl bg-primary/10 border border-primary/20">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1">school</span>
+</div>
+<div class="flex flex-col">
+<h1 class="text-[15px] font-extrabold tracking-tight leading-none text-ashoka-blue dark:text-primary">Ashoka Model School</h1>
+<p class="text-[13px] font-medium text-gray-500 dark:text-gray-400">News &amp; Updates</p>
+</div>
+</div>
+<div class="flex gap-1.5">
+<button class="size-9 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-[#121617] dark:text-gray-100">
+<span class="material-symbols-outlined text-[22px]">search</span>
+</button>
+<button class="relative size-9 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-[#121617] dark:text-gray-100">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border-2 border-white dark:border-gray-800"></span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex flex-col pb-24">
+<div class="flex gap-3 px-4 py-4 overflow-x-auto hide-scrollbar whitespace-nowrap">
+<div class="flex h-9 shrink-0 items-center justify-center rounded-full bg-ashoka-blue px-5 text-white shadow-sm">
+<p class="text-xs font-bold uppercase tracking-wider">All News</p>
+</div>
+<div class="flex h-9 shrink-0 items-center justify-center rounded-full bg-white dark:bg-gray-800 px-5 text-[#121617] dark:text-gray-300 border border-gray-200 dark:border-gray-700">
+<p class="text-xs font-semibold">Urgent</p>
+</div>
+<div class="flex h-9 shrink-0 items-center justify-center rounded-full bg-white dark:bg-gray-800 px-5 text-[#121617] dark:text-gray-300 border border-gray-200 dark:border-gray-700">
+<p class="text-xs font-semibold">Events</p>
+</div>
+<div class="flex h-9 shrink-0 items-center justify-center rounded-full bg-white dark:bg-gray-800 px-5 text-[#121617] dark:text-gray-300 border border-gray-200 dark:border-gray-700">
+<p class="text-xs font-semibold">Academics</p>
+</div>
+<div class="flex h-9 shrink-0 items-center justify-center rounded-full bg-white dark:bg-gray-800 px-5 text-[#121617] dark:text-gray-300 border border-gray-200 dark:border-gray-700">
+<p class="text-xs font-semibold">Results</p>
+</div>
+</div>
+<div class="px-4 py-2">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary scale-75" style="font-variation-settings: 'FILL' 1">push_pin</span>
+<h3 class="text-[11px] font-bold uppercase tracking-[0.15em] text-gray-500 dark:text-gray-400">Important Notices</h3>
+</div>
+<div class="relative overflow-hidden flex flex-col items-stretch justify-start rounded-2xl bg-priority-saffron dark:bg-orange-900/20 border border-primary/20 shadow-sm p-4 mb-4">
+<div class="flex justify-between items-start mb-2">
+<span class="px-2.5 py-1 rounded-lg bg-primary text-white text-[10px] font-bold uppercase tracking-wider">Urgent</span>
+<span class="text-[11px] font-medium text-primary/80 dark:text-primary/60">5 mins ago</span>
+</div>
+<h2 class="text-ashoka-blue dark:text-white text-lg font-extrabold leading-tight mb-2">School Assembly: Guest Speaker Dr. Mehta</h2>
+<p class="text-gray-700 dark:text-gray-300 text-sm leading-relaxed mb-4">
+                All students are required to gather in the main auditorium by 8:30 AM tomorrow for an inspirational session with our alumni.
+            </p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="size-6 rounded-full bg-ashoka-blue text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">record_voice_over</span>
+</div>
+<span class="text-xs font-semibold text-ashoka-blue/70 dark:text-primary/70">Principal's Office</span>
+</div>
+<button class="flex items-center gap-1 text-primary text-sm font-bold">
+                    View Schedule <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-4 py-2">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-[11px] font-bold uppercase tracking-[0.15em] text-gray-500 dark:text-gray-400">Recent Feed</h3>
+<span class="text-xs font-bold text-ashoka-blue dark:text-primary">Mark as read</span>
+</div>
+<div class="group bg-white dark:bg-gray-800/50 rounded-2xl border border-gray-100 dark:border-gray-700/50 shadow-sm overflow-hidden mb-5">
+<div class="w-full h-44 bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpgvivAJVwgDK_V_nTktqBFjBydO7tlPxLCGYSQlNMSPzYkJoYxl74HK2BLB-FCS7c5RzEr9aRFciTWWocAHDunbLquYumUCnPR8SkecYDY9KuJL2rrQUpOTe38JH8MPpoRGYPd-Nt816cKy8IaA2z5cJ4i0UCVeCuiB6ookE9C-cqqVOwHPP0LznpJhvBshPFgdUxyCzxcJqQV7jQRwganjG7CKeLvfOsL0GchFGnI9VzAm2uV4Cq4e4LI_GVpbcrWL9no1c7pVg");'></div>
+<div class="p-4">
+<div class="flex gap-2 mb-2">
+<span class="px-2.5 py-1 rounded-lg bg-secondary text-white text-[10px] font-bold uppercase tracking-wider">Events</span>
+</div>
+<h4 class="text-ashoka-blue dark:text-white text-base font-bold mb-1 group-hover:text-primary transition-colors">Inter-School Sports Meet 2024</h4>
+<p class="text-gray-500 dark:text-gray-400 text-sm line-clamp-2 mb-4">
+                    Ashoka Model School is hosting the regional sports meet this year. Registrations for Athletics and Swimming are now open at the physical education office.
+                </p>
+<div class="flex items-center justify-between pt-4 border-t border-gray-50 dark:border-gray-700">
+<span class="text-[10px] text-gray-400 font-medium uppercase">Posted 2 hours ago</span>
+<button class="text-sm font-bold text-secondary flex items-center gap-1">
+                        Register Now <span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800/50 rounded-2xl border border-gray-100 dark:border-gray-700/50 shadow-sm p-4 mb-5">
+<div class="flex items-start gap-4">
+<div class="size-12 shrink-0 rounded-xl bg-ashoka-blue/10 dark:bg-ashoka-blue/30 flex items-center justify-center text-ashoka-blue dark:text-primary">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+</div>
+<div class="grow">
+<div class="flex justify-between items-start mb-1">
+<span class="px-2.5 py-0.5 rounded-lg bg-ashoka-blue/10 dark:bg-ashoka-blue/30 text-ashoka-blue dark:text-primary text-[10px] font-bold uppercase tracking-wider">Academics</span>
+<span class="text-[10px] text-gray-400">Yesterday</span>
+</div>
+<h4 class="text-ashoka-blue dark:text-white text-base font-bold mb-1">Updated Board Exam Syllabus</h4>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-3 leading-snug">
+                        The revised syllabus for Grade 12 CBSE Board Exams (2024-25) has been uploaded. Please download for reference.
+                    </p>
+<button class="w-full h-10 bg-ashoka-blue text-white rounded-xl text-xs font-bold transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">download</span> Download PDF
+                    </button>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800/50 rounded-2xl border border-gray-100 dark:border-gray-700/50 shadow-sm p-4 mb-4">
+<div class="flex justify-between items-start mb-2">
+<span class="px-2.5 py-1 rounded-lg bg-primary text-white text-[10px] font-bold uppercase tracking-wider">Urgent</span>
+<span class="text-[10px] text-gray-400">2 days ago</span>
+</div>
+<h4 class="text-ashoka-blue dark:text-white text-base font-bold mb-1">Fee Submission Reminder</h4>
+<p class="text-gray-500 dark:text-gray-400 text-sm">
+                The last date for Quarter 3 fee submission is 15th October. Please ensure timely payment to avoid late charges.
+            </p>
+</div>
+</div>
+<div class="flex flex-col items-center py-12 px-8 text-center">
+<div class="size-16 bg-gray-50 dark:bg-gray-800 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-gray-300 dark:text-gray-600 text-3xl">done_all</span>
+</div>
+<p class="text-sm font-semibold text-gray-400">All caught up with Ashoka Model School news!</p>
+</div>
+</main>
+<button class="fixed bottom-24 right-6 size-14 bg-ashoka-blue text-white rounded-full shadow-lg shadow-ashoka-blue/30 flex items-center justify-center z-50 transition-transform active:scale-90">
+<span class="material-symbols-outlined text-3xl">edit_note</span>
+</button>
+<nav class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-background-dark/90 ios-blur border-t border-gray-100 dark:border-gray-800 px-6 py-3 pb-8 flex items-center justify-between z-50">
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Results</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">notifications</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Notice</span>
+<div class="h-1 w-1 bg-primary rounded-full"></div>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+</div>
+</nav>
+
+</body></html>
